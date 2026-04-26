@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Data Management</h1>
+
+<div class="form-container">
+  <input type="text" id="name" placeholder="Name">
+  <input type="text" id="regno" placeholder="Register No">
+  <input type="text" id="dept" placeholder="Department">
+  <button onclick="addStudent()">Add Student</button>
+</div>
+
+<div class="import-container">
+  <h3>Batch Import (CSV)</h3>
+  <input type="file" id="fileInput" accept=".csv">
+  <button onclick="importCSV()">Import</button>
+</div>
+
+<input type="text" id="search" placeholder="Search..." onkeyup="searchStudent()">
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Register No</th>
+      <th>Department</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody id="studentTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
